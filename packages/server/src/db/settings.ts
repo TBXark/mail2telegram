@@ -87,7 +87,7 @@ export function defaultSettings(env: Environment): RuntimeSettings {
             (env.OPENAI_API_KEY && !(env.AI && env.WORKERS_AI_MODEL) ? 'openai' : 'workers-ai'),
         openaiApiKey: env.OPENAI_API_KEY || '',
         workersAiModel: env.WORKERS_AI_MODEL || '',
-        openaiChatModel: env.OPENAI_CHAT_MODEL || 'gpt-4o-mini',
+        openaiChatModel: env.OPENAI_CHAT_MODEL || 'gpt-6-luna',
         openaiBaseUrl:
             openaiBaseUrl(env.OPENAI_BASE_URL || env.OPENAI_COMPLETIONS_API || '') || 'https://api.openai.com/v1',
         summaryTargetLang: env.SUMMARY_TARGET_LANG || 'english',
